@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:31:08Z",
+  "generated_at": "2026-12-05T22:10:12Z",
   "total_sources": 23,
   "ok_sources": 22,
   "stale_sources": 0,
@@ -16,8 +16,8 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-05T03:30:49Z",
-      "vintage": "2026-12-04",
+      "fetched_at": "2026-12-05T22:09:42Z",
+      "vintage": "2026-11-01",
       "record_count": 24,
       "error": null
     },
@@ -114,7 +114,7 @@
       "geo": "National / State",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-04T22:07:09Z",
+      "fetched_at": "2026-12-05T22:10:03Z",
       "vintage": "2026-09",
       "record_count": 51,
       "error": null
@@ -128,8 +128,8 @@
       "geo": "National / State / County / City",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-11-20T08:51:44Z",
-      "vintage": "2026-09",
+      "fetched_at": "2026-12-05T22:09:44Z",
+      "vintage": "2026-10",
       "record_count": 3195,
       "error": null
     },
@@ -142,7 +142,7 @@
       "geo": "State / County / City",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-11-20T08:43:14Z",
+      "fetched_at": "2026-12-05T22:09:49Z",
       "vintage": "2026-10-31",
       "record_count": 4558,
       "error": null
@@ -156,7 +156,7 @@
       "geo": "State / Metro / County",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-11-20T08:43:17Z",
+      "fetched_at": "2026-12-05T22:09:50Z",
       "vintage": "202610",
       "record_count": 3119,
       "error": null
@@ -170,7 +170,7 @@
       "geo": "State / Port x HS",
       "key": "CENSUS_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-11-20T08:44:34Z",
+      "fetched_at": "2026-12-05T22:10:01Z",
       "vintage": "2026-09",
       "record_count": 9,
       "error": null
@@ -184,8 +184,8 @@
       "geo": "State / County",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-11-20T08:44:44Z",
-      "vintage": "2025-11-20..2026-11-20",
+      "fetched_at": "2026-12-05T22:10:11Z",
+      "vintage": "2025-12-05..2026-12-05",
       "record_count": 3195,
       "error": null
     },
@@ -198,9 +198,9 @@
       "geo": "National / State",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-11-20T08:42:37Z",
-      "vintage": "2026-11-20",
-      "record_count": 24,
+      "fetched_at": "2026-12-05T22:10:11Z",
+      "vintage": "2026-12-05",
+      "record_count": 28,
       "error": null
     },
     {
