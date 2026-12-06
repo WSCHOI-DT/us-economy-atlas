@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:10:12Z",
+  "generated_at": "2026-12-06T03:08:20Z",
   "total_sources": 23,
   "ok_sources": 22,
   "stale_sources": 0,
@@ -16,8 +16,8 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-05T22:09:42Z",
-      "vintage": "2026-11-01",
+      "fetched_at": "2026-12-06T03:07:48Z",
+      "vintage": "2026-12-04",
       "record_count": 24,
       "error": null
     },
@@ -30,7 +30,7 @@
       "geo": "National",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:30:50Z",
+      "fetched_at": "2026-12-06T03:07:50Z",
       "vintage": "2026-12-03",
       "record_count": 106,
       "error": null
@@ -44,8 +44,8 @@
       "geo": "National / Sector",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:30:50Z",
-      "vintage": "2026-12-04",
+      "fetched_at": "2026-12-06T03:07:51Z",
+      "vintage": "2026-12-07",
       "record_count": 30,
       "error": null
     },
@@ -58,7 +58,7 @@
       "geo": "National / Policy",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:30:51Z",
+      "fetched_at": "2026-12-06T03:07:52Z",
       "vintage": "2026-09-24",
       "record_count": 24,
       "error": null
@@ -72,7 +72,7 @@
       "geo": "Corporate (10 Bellwethers)",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:30:56Z",
+      "fetched_at": "2026-12-06T03:07:57Z",
       "vintage": "2026-12-02",
       "record_count": 10,
       "error": null
@@ -86,9 +86,9 @@
       "geo": "State / ZIP",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:31:05Z",
-      "vintage": "2025-12-05..2026-12-05",
-      "record_count": 7380772,
+      "fetched_at": "2026-12-06T03:08:18Z",
+      "vintage": "2025-12-06..2026-12-06",
+      "record_count": 7385102,
       "error": null
     },
     {
@@ -100,9 +100,9 @@
       "geo": "State / County",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-05T03:31:07Z",
-      "vintage": "2026-12-01",
-      "record_count": 363,
+      "fetched_at": "2026-12-06T03:08:20Z",
+      "vintage": "2026-12-02",
+      "record_count": 362,
       "error": null
     },
     {
