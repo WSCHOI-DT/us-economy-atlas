@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:08:20Z",
+  "generated_at": "2026-12-07T03:14:10Z",
   "total_sources": 23,
   "ok_sources": 22,
   "stale_sources": 0,
@@ -16,7 +16,7 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-06T03:07:48Z",
+      "fetched_at": "2026-12-07T03:13:51Z",
       "vintage": "2026-12-04",
       "record_count": 24,
       "error": null
@@ -30,7 +30,7 @@
       "geo": "National",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:07:50Z",
+      "fetched_at": "2026-12-07T03:13:52Z",
       "vintage": "2026-12-03",
       "record_count": 106,
       "error": null
@@ -44,7 +44,7 @@
       "geo": "National / Sector",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:07:51Z",
+      "fetched_at": "2026-12-07T03:13:53Z",
       "vintage": "2026-12-07",
       "record_count": 30,
       "error": null
@@ -58,7 +58,7 @@
       "geo": "National / Policy",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:07:52Z",
+      "fetched_at": "2026-12-07T03:13:54Z",
       "vintage": "2026-09-24",
       "record_count": 24,
       "error": null
@@ -72,7 +72,7 @@
       "geo": "Corporate (10 Bellwethers)",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:07:57Z",
+      "fetched_at": "2026-12-07T03:13:59Z",
       "vintage": "2026-12-02",
       "record_count": 10,
       "error": null
@@ -86,9 +86,9 @@
       "geo": "State / ZIP",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:08:18Z",
-      "vintage": "2025-12-06..2026-12-06",
-      "record_count": 7385102,
+      "fetched_at": "2026-12-07T03:14:09Z",
+      "vintage": "2025-12-07..2026-12-07",
+      "record_count": 7395444,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "geo": "State / County",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-06T03:08:20Z",
+      "fetched_at": "2026-12-07T03:14:10Z",
       "vintage": "2026-12-02",
       "record_count": 362,
       "error": null
