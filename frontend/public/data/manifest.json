@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:43:19Z",
+  "generated_at": "2026-12-12T11:48:06Z",
   "total_sources": 23,
   "ok_sources": 22,
   "stale_sources": 0,
@@ -16,8 +16,8 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-12T11:43:17Z",
-      "vintage": "2026-12-10",
+      "fetched_at": "2026-12-12T11:47:44Z",
+      "vintage": "2026-12-11",
       "record_count": 24,
       "error": null
     },
@@ -30,8 +30,8 @@
       "geo": "National",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:29:59Z",
-      "vintage": "2026-12-09",
+      "fetched_at": "2026-12-12T11:47:45Z",
+      "vintage": "2026-12-10",
       "record_count": 106,
       "error": null
     },
@@ -44,8 +44,8 @@
       "geo": "National / Sector",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:30:00Z",
-      "vintage": "2026-12-11",
+      "fetched_at": "2026-12-12T11:47:46Z",
+      "vintage": "2026-12-14",
       "record_count": 30,
       "error": null
     },
@@ -58,7 +58,7 @@
       "geo": "National / Policy",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:30:01Z",
+      "fetched_at": "2026-12-12T11:47:47Z",
       "vintage": "2026-09-24",
       "record_count": 24,
       "error": null
@@ -72,8 +72,8 @@
       "geo": "Corporate (10 Bellwethers)",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:30:06Z",
-      "vintage": "2026-12-07",
+      "fetched_at": "2026-12-12T11:47:52Z",
+      "vintage": "2026-12-11",
       "record_count": 10,
       "error": null
     },
@@ -86,9 +86,9 @@
       "geo": "State / ZIP",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:30:15Z",
-      "vintage": "2025-12-11..2026-12-11",
-      "record_count": 7437395,
+      "fetched_at": "2026-12-12T11:48:05Z",
+      "vintage": "2025-12-12..2026-12-12",
+      "record_count": 7449947,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "geo": "State / County",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-11T11:30:16Z",
+      "fetched_at": "2026-12-12T11:48:06Z",
       "vintage": "2026-12-02",
       "record_count": 362,
       "error": null
