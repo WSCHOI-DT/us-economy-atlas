@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:20:28Z",
+  "generated_at": "2026-12-19T01:02:05Z",
   "total_sources": 23,
   "ok_sources": 22,
   "stale_sources": 0,
@@ -16,7 +16,7 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-18T01:20:06Z",
+      "fetched_at": "2026-12-19T01:02:04Z",
       "vintage": "2026-12-17",
       "record_count": 24,
       "error": null
@@ -114,7 +114,7 @@
       "geo": "National / State",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-12T11:43:19Z",
+      "fetched_at": "2026-12-19T01:02:05Z",
       "vintage": "2026-09",
       "record_count": 51,
       "error": null
