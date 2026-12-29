@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:01:54Z",
+  "generated_at": "2026-12-29T04:11:41Z",
   "total_sources": 23,
   "ok_sources": 21,
   "stale_sources": 1,
@@ -16,8 +16,8 @@
       "geo": "National",
       "key": "FRED_API_KEY",
       "status": "ok",
-      "fetched_at": "2026-12-28T01:59:34Z",
-      "vintage": "2026-12-24",
+      "fetched_at": "2026-12-29T04:10:20Z",
+      "vintage": "2026-12-28",
       "record_count": 24,
       "error": null
     },
@@ -30,8 +30,8 @@
       "geo": "National",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-28T01:59:36Z",
-      "vintage": "2026-12-23",
+      "fetched_at": "2026-12-29T04:10:22Z",
+      "vintage": "2026-12-24",
       "record_count": 106,
       "error": null
     },
@@ -44,7 +44,7 @@
       "geo": "National / Sector",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-28T01:59:36Z",
+      "fetched_at": "2026-12-29T04:10:23Z",
       "vintage": "2026-12-28",
       "record_count": 30,
       "error": null
@@ -58,7 +58,7 @@
       "geo": "National / Policy",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-28T01:59:37Z",
+      "fetched_at": "2026-12-29T04:10:23Z",
       "vintage": "2026-12-14",
       "record_count": 24,
       "error": null
@@ -72,7 +72,7 @@
       "geo": "Corporate (10 Bellwethers)",
       "key": null,
       "status": "ok",
-      "fetched_at": "2026-12-28T01:59:43Z",
+      "fetched_at": "2026-12-29T04:10:30Z",
       "vintage": "2026-12-21",
       "record_count": 10,
       "error": null
@@ -85,11 +85,11 @@
       "cadence": "Daily",
       "geo": "State / ZIP",
       "key": null,
-      "status": "stale",
-      "fetched_at": "2026-12-27T01:20:37Z",
-      "vintage": "2025-12-27..2026-12-27",
-      "record_count": 7479431,
-      "error": "GET failed after retries: curl(22) https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&date_received_min=2025-12-28: curl: (22) The requested URL returned error: 503\n"
+      "status": "ok",
+      "fetched_at": "2026-12-29T04:10:40Z",
+      "vintage": "2025-12-29..2026-12-29",
+      "record_count": 7466818,
+      "error": null
     },
     {
       "id": "fema",
@@ -99,11 +99,11 @@
       "cadence": "Daily",
       "geo": "State / County",
       "key": null,
-      "status": "ok",
+      "status": "stale",
       "fetched_at": "2026-12-28T02:01:54Z",
       "vintage": "2026-12-02",
       "record_count": 358,
-      "error": null
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "id": "eia",
